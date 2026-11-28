@@ -202,7 +202,7 @@ export default function Home() {
       </section>
 
       <footer className="border-t border-gray-800 px-6 py-8 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} Faiaz Rahman. All rights reserved.
+        © 2026 Faiaz Rahman. All rights reserved.
       </footer>
     </main>
   );
