@@ -1,69 +1,209 @@
-import Image from "next/image";
+import { Mail, ExternalLink, Code2 } from "lucide-react";
+
+const projects = [
+  {
+    name: "FixMate",
+    description:
+      "A full-stack platform connecting customers with technicians for smart device and home appliance repair services.",
+    tech: ["Next.js", "TypeScript", "MongoDB", "Express.js", "Stripe"],
+    live: "https://fixmate-client-puce.vercel.app/",
+    github: "https://github.com/Faiazrahman07/Fixmate-client",
+  },
+  {
+    name: "FitLog",
+    description:
+      "A fitness tracking web application that helps users manage fitness activities and track their records.",
+    tech: ["React", "TypeScript", "Tailwind CSS"],
+    live: "https://fit-check-five-tawny.vercel.app/",
+    github: "https://github.com/Faiazrahman07/Fit-check",
+  },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="min-h-screen bg-[#0a0a0a] text-white">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+        <h1 className="text-xl font-bold tracking-wide">
+          Faiaz<span className="text-blue-500">.</span>
+        </h1>
+
+        <div className="flex gap-6 text-sm text-gray-400">
+          <a href="#about" className="hover:text-white">About</a>
+          <a href="#skills" className="hover:text-white">Skills</a>
+          <a href="#projects" className="hover:text-white">Projects</a>
+          <a href="#contact" className="hover:text-white">Contact</a>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+      </nav>
+
+      <section className="mx-auto flex min-h-[80vh] max-w-6xl flex-col justify-center px-6">
+        <p className="mb-4 text-blue-400">Hello, I'm</p>
+
+        <h2 className="text-5xl font-bold leading-tight md:text-7xl">
+          Faiaz Rahman
+        </h2>
+
+        <h3 className="mt-4 text-2xl font-semibold text-gray-400 md:text-4xl">
+          Junior Full-Stack Developer
+        </h3>
+
+        <p className="mt-6 max-w-2xl leading-7 text-gray-400">
+          I build modern, responsive, and user-friendly web applications
+          using React, Next.js, TypeScript, and Node.js. I enjoy learning
+          new technologies and solving real-world problems through code.
+        </p>
+
+        <div className="mt-8 flex flex-wrap gap-4">
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            href="#projects"
+            className="rounded-lg bg-blue-600 px-6 py-3 font-medium transition hover:bg-blue-700"
+          >
+            View My Projects
+          </a>
+
+          <a
+            href="https://github.com/Faiazrahman07"
             target="_blank"
             rel="noopener noreferrer"
+            className="rounded-lg border border-gray-700 px-6 py-3 transition hover:bg-gray-900"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+            GitHub
           </a>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section id="about" className="mx-auto max-w-6xl px-6 py-20">
+        <h2 className="mb-6 text-3xl font-bold">About Me</h2>
+
+        <p className="max-w-3xl leading-8 text-gray-400">
+          I am an Information and Communication Technology student at
+          Noakhali Science and Technology University with a strong interest
+          in full-stack web development. I have experience building web
+          applications using modern frontend and backend technologies.
+          My goal is to become a skilled software developer and
+          contribute to impactful projects.
+        </p>
+      </section>
+
+      <section id="skills" className="mx-auto max-w-6xl px-6 py-20">
+        <h2 className="mb-10 text-3xl font-bold">Technical Skills</h2>
+
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">
+          {[
+            "JavaScript",
+            "TypeScript",
+            "React.js",
+            "Next.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Tailwind CSS",
+            "HTML5",
+            "CSS3",
+            "Git",
+            "GitHub",
+          ].map((skill) => (
+            <div
+              key={skill}
+              className="rounded-xl border border-gray-800 bg-[#111111] px-5 py-4 text-center text-gray-300 transition hover:border-blue-500"
+            >
+              {skill}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="projects" className="mx-auto max-w-6xl px-6 py-20">
+        <h2 className="mb-10 text-3xl font-bold">Featured Projects</h2>
+
+        <div className="grid gap-6 md:grid-cols-2">
+          {projects.map((project) => (
+            <div
+              key={project.name}
+              className="rounded-2xl border border-gray-800 bg-[#111111] p-6 transition hover:border-blue-500"
+            >
+              <div className="mb-4 flex items-center gap-3">
+                <Code2 className="text-blue-500" />
+                <h3 className="text-xl font-semibold">{project.name}</h3>
+              </div>
+
+              <p className="mb-5 leading-7 text-gray-400">
+                {project.description}
+              </p>
+
+              <div className="mb-6 flex flex-wrap gap-2">
+                {project.tech.map((tech) => (
+                  <span
+                    key={tech}
+                    className="rounded-md bg-gray-800 px-3 py-1 text-xs text-gray-300"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+
+              <div className="flex gap-5">
+                <a
+                  href={project.live}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-sm text-blue-400 hover:text-blue-300"
+                >
+                  Live Demo <ExternalLink size={16} />
+                </a>
+
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm text-gray-300 hover:text-white"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="contact" className="mx-auto max-w-6xl px-6 py-20">
+        <h2 className="mb-6 text-3xl font-bold">Let's Connect</h2>
+
+        <p className="mb-8 max-w-xl leading-7 text-gray-400">
+          I am interested in internship opportunities and collaborating
+          on exciting web development projects. Feel free to contact me.
+        </p>
+
+        <div className="flex flex-wrap gap-5">
+          <a
+            href="mailto:faiazrahman332@gmail.com"
+            className="flex items-center gap-2 text-gray-300 hover:text-blue-400"
+          >
+            <Mail size={18} /> Email
+          </a>
+
+          <a
+            href="https://github.com/Faiazrahman07"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-blue-400"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/faiaz-rahman-91093539b/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-blue-400"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </section>
+
+      <footer className="border-t border-gray-800 px-6 py-8 text-center text-sm text-gray-500">
+        © {new Date().getFullYear()} Faiaz Rahman. All rights reserved.
+      </footer>
+    </main>
   );
 }
